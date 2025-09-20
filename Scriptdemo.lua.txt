@@ -1,0 +1,66 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "kRaI Emote Hub",
+         Animation = "Youtube: kRai"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=87950617999882",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "AFEM"})
+     local Tab2o = MakeTab({Name = "Emote Pack"})
+     local Tab3o = MakeTab({Name = "Emote |1|"})
+     local Tab4o = MakeTab({Name = "Emote |2|"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Redz Hub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://yarhm.mhi.im/scr?channel=afem", false))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "Emote Pack",
+    Callback = function()
+	  loadstring(game:HttpGet("https://gist.githubusercontent.com/Defy-cloud/128d2dfc5030202b6d072807a89a790c/raw/043331f680a7d5954f0a1f9370560851ab3e3205/EmotePackFixer.lua"))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "EMOTE(1)",
+    Callback = function()
+	  loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/Gi7331/scripts/main/Emote.lua"))(
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "EMOTE(2)",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua"))()
+  end
+  })
